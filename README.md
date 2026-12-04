@@ -9,9 +9,10 @@ Second-year Computer Science student in Kolkata, India, looking for a Data Analy
 
 
 ## 📂 Projects:
-- [Gold Price Volatility Analysis](https://github.com/SkFahadUddin/gold-volatility-analysis): daily gold prices from 2000 to 2026, analysed with MySQL, Pandas and Seaborn.
+- [Gold Price Volatility Analysis](https://github.com/SkFahadUddin/gold-volatility-analysis): daily gold prices from 2000 to 2026, analysed with Excel, MySQL, Pandas and Seaborn.
 - [SQL Store Database](https://github.com/SkFahadUddin/sql-store-database): four-table MySQL database with 25 queries using joins, CTEs and window functions.
 - [Flask Task Manager](https://github.com/SkFahadUddin/[task-manager-repo-name]): Flask web app with user authentication and CRUD operations, stored in MySQL.
+- [Gold, US Dollar and Treasury Yield Analysis](https://github.com/SkFahadUddin/gold-dollar-yields-analysis):Merged daily gold, US Dollar Index and 10-year Treasury yield data, used MySQL, Pandas and Seaborn,Matplot,Python,Tableau
 
 
 ## 🌐 Contact:
